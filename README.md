@@ -1,6 +1,14 @@
-**Double Pendulum**
+**1 Orbit 3 Methods: Newtonian, Lagrangian, Hamiltonian**
 
-Simple Double Pendulum on Python, simulating Lagrangian mechanics.
+Simulation of 1 planet orbiting 1 star 3 times, with Newtonian, Lagrangian, Hamilton formulations.
 
-*description*
-2 pendulums joined end to end on rod of length L
+Simple project to learn classical mechanics fundamentals.
+
+*Setup*
+- Python (NumPy, Matplotlib)
+
+*Math/Physics needed*
+-
+
+
+
