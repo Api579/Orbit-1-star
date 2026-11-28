@@ -4,7 +4,7 @@
 *Simulation of 1 planet orbiting 1 star 3 times, with Newtonian, Lagrangian, Hamilton formulations.*
 
 **Setup**
-- Python (NumPy, Matplotlib)
+- Python (NumPy, Matplotlib,SciPy)
 
 **Learning resources used for background knowledge**
 
