@@ -6,7 +6,14 @@
 **Setup**
 - Python (NumPy, Matplotlib)
 
-**Math/Physics needed**
+**Learning resources used for background knowledge**
+
+- David Tong, Dynamics and Relativity, lecture notes
+- David Tong, Classical Dynamics, lecture notes
+- MIT OCW 18.03 | Spring 2010 | Undergraduate, differential equations
+- Jake Vanderplus Matplotlib Animation tutorial
+
+
 
 
 
