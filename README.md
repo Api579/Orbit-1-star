@@ -17,17 +17,17 @@
 
 **Stage 1 Results: Newtonian**
 
-![Stage 1 plots](images/stage1_plots.png)
+![Stage 1 plots](Screenshot1.png)
 
 The Earth going around the Sun for 10 years, simulated two ways:
 - The simple method (Euler) slowly lets the Earth spiral away.
 - While the better method (RK2) keeps it on the same circle, like the real Earth.
 
-![Orbit animation](images/stage1_animation.png)
+![Orbit animation](Screenshot2.png)
 
 A png of animation of the Earth (blue) circling the Sun (orange).
 
-![dt test](images/stage1_dt_test.png)
+![dt test](Screenshot3.png)
 
 Making the time steps smaller makes both methods more accurate, but the better method improves much faster.
 
